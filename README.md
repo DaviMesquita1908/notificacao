@@ -6,6 +6,19 @@ Esta API é responsável pelo envio de notificações por e-mail dentro do siste
 
 Sua implementação permite incorporar a comunicação por e-mail à solução, complementando as funcionalidades oferecidas pelas demais aplicações do sistema.
 
+```mermaid
+flowchart TD
+    A[Cliente / Frontend] --> B[BFF]
+
+    B --> C[API de Usuários]
+    B --> D[API de Agendamento de Tarefas]
+    B --> E[API de Notificações]
+
+    C --> F[(PostgreSQL)]
+    D --> G[(MongoDB)]
+    E --> H[Envio de E-mails]
+```
+
 ## Tecnologias Utilizadas
 
 - Java
